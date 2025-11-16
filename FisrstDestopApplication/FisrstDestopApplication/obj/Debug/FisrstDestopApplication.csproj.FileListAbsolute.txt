@@ -26,3 +26,6 @@ F:\Ritik\FisrstDestopApplication\FisrstDestopApplication\obj\Debug\FisrstDestopA
 F:\Ritik\FisrstDestopApplication\FisrstDestopApplication\obj\Debug\FisrstDestopApplication.registrationForm.resources
 F:\Ritik\FisrstDestopApplication\FisrstDestopApplication\obj\Debug\FisrstDestopApplication.WelcomForm.resources
 F:\Ritik\FisrstDestopApplication\FisrstDestopApplication\obj\Debug\FisrstDestopApplication.csproj.GenerateResource.Cache
+E:\coding\C sharp\FisrstDestopApplication\FisrstDestopApplication\bin\Debug\FisrstDestopApplication.exe.config
+E:\coding\C sharp\FisrstDestopApplication\FisrstDestopApplication\obj\Debug\FisrstDestopApplication.exe
+E:\coding\C sharp\FisrstDestopApplication\FisrstDestopApplication\obj\Debug\FisrstDestopApplication.pdb
